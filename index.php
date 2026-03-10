@@ -11,7 +11,7 @@ $message = "Welcome from CI/CD demo - Version 1";
 
 <h1><?php echo $message; ?></h1>
 
-<p>This page was updated and redeployed using Jenkins</p>
+<p>This page was updated and redeployed using Jenkins, Seriously</p>
 
 </body>
 </html>
